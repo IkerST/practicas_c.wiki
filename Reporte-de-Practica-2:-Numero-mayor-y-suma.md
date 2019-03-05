@@ -1,6 +1,6 @@
-# Practica 1
+# Practica 2
 
-## Comparación de Variable Char
+## Numero mayor y Suma 30
 
 ***
 
