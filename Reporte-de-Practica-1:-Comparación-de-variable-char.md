@@ -38,3 +38,5 @@ CG 6.4: Estructura ideas y argumentos de manera clara, coherente y sintética.
 ***
 
 ### Conclusión
+
+El texto de dos variables en C++ puede ser comparado haciendo uso de un 'IF' junto con la función 'strcmp'.
