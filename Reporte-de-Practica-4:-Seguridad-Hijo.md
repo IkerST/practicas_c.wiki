@@ -27,7 +27,7 @@ CG 6.4: Estructura ideas y argumentos de manera clara, coherente y sintética.
 
 ### Desarrollo
 
-[Código](https://github.com/IkerST/practicas_c/blob/master/mayor_suma_30.cpp)
+[Código](https://github.com/IkerST/practicas_c/blob/master/seguridad_hijo.cpp)
 
 ***
 
