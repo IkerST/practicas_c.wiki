@@ -1,1 +1,1 @@
-Welcome to the practicas_c wiki!
+Bienvenido a la wiki, aquí encontrarás los reportes de practicas
