@@ -33,7 +33,7 @@ CG 6.4: Estructura ideas y argumentos de manera clara, coherente y sintética.
 
 ### Evidencias
 
-" Capturas "
+[[/images/practica1.png|Captura]]
 
 ***
 
