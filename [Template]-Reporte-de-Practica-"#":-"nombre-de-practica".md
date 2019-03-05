@@ -1,5 +1,7 @@
 # Practica "#"
+
 ## "nombre de practica"
+
 ***
 
 | Unidad De Aprendizaje | Estructura de datos     |
@@ -10,16 +12,25 @@
 |              **Profesor** | Héctor Morante Perfecto |
 
 ***
+
 ### Propósito
+
 " Proposito de la practica "
 ***
+
 ### Competencias
+
 " Competencias Genéricas y Profesionales "
 ***
+
 ### Desarrollo
+
 " Link del Commit o Archivo "
 ***
+
 ### Evidencias
+
 " Capturas "
 ***
+
 ### Conclusión
