@@ -1,6 +1,6 @@
-# Practica 5
+# Funciones 1
 
-## Password
+## Potencias
 
 ***
 
